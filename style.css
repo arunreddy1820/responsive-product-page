@@ -1,0 +1,261 @@
+.bg-container-mobile{
+    background-color: white;
+    width: 420px;
+}
+
+.navbar{
+    width: 95%;
+    max-width: 350px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-left: 25px;
+    margin-right: 25px;
+    align-items: flex-end;
+}
+
+.hamburger-icon-mobile{
+    width: 16px;
+    height: 16px;
+    color: black;
+}
+
+.company-logo-mobile{
+    width: 100px;
+    height: 44px;
+    margin-left: 50px;
+    color: black;
+}
+
+.icons-mobile{
+    display: flex;
+    align-items: center;
+}
+
+.icons{
+    margin-left: 10px;
+    color: black;
+}
+
+.main-container{
+    width: 90%;
+    max-width: 333px;
+    margin-left: 20px;
+    height: 333px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.swipe-icon{
+    width: 16px;
+    height: 38px;
+}
+
+.product-image-container{
+    width: 90%;
+}
+
+.bottle-image-container{
+    background-image: url("https://res.cloudinary.com/dsm3i4h3f/image/upload/v1756640452/24-bg_943a01c3-4b73-4f7c-89f3-1efb3d883c64.webp_t4u01a.png");
+    background-size: cover;
+}
+
+.product-heading{
+    font-weight: 400;
+    font-style: normal;
+    font-family: "Roboto";
+    font-size: 40px;
+    margin-left: 20px;
+}
+
+.super-script{
+    font-size: 8px;
+    vertical-align: super;
+    position: relative;
+    top: -1.1em;  
+}
+
+.numbers{
+    font-size: 48px;
+    font-weight: 500;
+}
+
+.product-description-card{
+    margin-left: 20px;
+    width: 205px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    background-color: #66666615;
+    justify-content: center;
+    border-radius: 95px;
+    
+}
+
+.i-icon{
+    height: 16px;
+    width: 16px;
+    margin-right: 5px;
+}
+
+.description-card-text{
+    font-weight: 400;
+    font-family: "Roboto";
+    font-size: 14px;
+    line-height: 25px;
+}
+
+.arrow{
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.description-box{
+    margin-left: 20px;
+    margin-right: 15px;
+    background-color: #ffffff;
+    padding: 20px;
+    box-shadow: 0 2px 2px rgba(0,0,0,0.2);
+}
+
+.description-box-inner{
+    background-color: #66666615;
+    padding: 15px;
+    border-radius: 3px;
+}
+
+.colors-container{
+    display: flex;
+}
+
+.color-container{
+    display: flex;
+    flex-direction: column;
+    margin-right: 3px;
+}
+
+.rectangle{
+    width: 38px;
+    height: 4px;
+    margin-top: -6px;
+}
+
+@media screen and (min-width:767px){
+    .bg-container-mobile{
+        display: none;
+    }
+}
+
+.bg-container-desktop{
+    width: 1440px;
+    margin-left: 5%;
+    justify-content: center;
+}
+
+.navbar-desktop{
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 2%;
+    padding-right: 2px;
+    align-items: center;
+}
+
+.nav-list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 40%;
+    padding-right: 20px;
+}
+
+.nav-list-2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 20%;
+}
+
+.manuka-nav-box{
+    border: 1px solid black;
+    padding: 12px 20px;
+    border-radius: 30px;
+    width: 170px;
+}
+
+.main-container-desktop{
+    width: 100%;
+    margin-left: 20px;
+    height: 333px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left-section-bottom{
+    flex-wrap: wrap;
+    margin-top: 50px;
+}
+
+.container{
+    display: flex;
+}
+
+.right-section{
+    width: 45%;
+}
+
+.certificate{
+    width: 70px;
+    height: 70px;
+}
+
+.quantity{
+    margin-left: 25px;
+    background-color: #F1B434;
+    padding: 0px 50px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 40px;
+    width: 15%;
+}
+
+.add-to-cart{
+    background-color: #313131;
+    color: white;
+    width: 300px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.line {
+    position: relative;
+    width: 90%;
+    height: 2px;
+    margin-left: 25px;
+    background: linear-gradient(to right, #E87722, #E10600, #CE0F69, #830065, #0085CA, #3BAD4E, #203E96);
+    border-radius: 4px;
+}
+
+.dot {
+    position: absolute;
+    top: 50%;
+    left: 50%; /* place dot in the middle */
+    transform: translate(-50%, -50%);
+    width: 14px;
+    height: 14px;
+    background: #222;
+    border-radius: 50%;
+}
+
+.popup-box{
+    display: none;
+}
+
+@media screen and (max-width:767px){
+    .bg-container-desktop{
+        display: none;
+    }
+}
